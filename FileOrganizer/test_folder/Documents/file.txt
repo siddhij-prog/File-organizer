@@ -1,0 +1,6 @@
+lets begin !!
+welcome to my first file 
+1234
+the endappending the text in file
+adding multiple lines
+stop
